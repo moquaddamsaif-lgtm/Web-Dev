@@ -2,6 +2,6 @@
 window.PORTFOLIO_CONFIG = {
   name: "Moquaddam Saif",
   email: "moquaddam.saif@example.com", // replace with your real email
-  github: "",   // paste your GitHub profile URL; the link stays hidden while empty
+  github: "https://github.com/moquaddamsaif-lgtm/Web-Dev",   // paste your GitHub profile URL; the link stays hidden while empty
   linkedin: ""  // paste your LinkedIn profile URL; the link stays hidden while empty
 };
